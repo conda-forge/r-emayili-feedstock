@@ -3,7 +3,7 @@
 
 package:
   name: r-emayili
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2182b0921d46281a79c90eab6391ba480142b47d733ef720c33a2493b2380a91
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
